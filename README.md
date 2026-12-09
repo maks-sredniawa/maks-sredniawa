@@ -22,6 +22,7 @@
 | <a href="https://play.google.com/store/apps/details?id=binky.bunny.and.rabbit.tracker"><img src="https://maksforge.com/assets/icons/binky.webp" width="48" alt="Binky icon"></a> | **[Binky](https://play.google.com/store/apps/details?id=binky.bunny.and.rabbit.tracker)** | Track your rabbit's weight, health and care. · [website](https://maksforge.com/binky-app/) · [code](https://github.com/maks-sredniawa/binky-app) |
 | <a href="https://play.google.com/store/apps/details?id=io.github.srednimax.gloam"><img src="https://maksforge.com/assets/icons/gloam.webp" width="48" alt="Gloam icon"></a> | **[Gloam](https://play.google.com/store/apps/details?id=io.github.srednimax.gloam)** | Dim the screen below Android's lowest brightness. · [website](https://maksforge.com/gloam/) · [code](https://github.com/maks-sredniawa/gloam) |
 | <a href="https://play.google.com/store/apps/details?id=io.github.srednimax.urgent"><img src="https://maksforge.com/assets/icons/urgent.webp" width="48" alt="Urgent call icon"></a> | **[Urgent call](https://play.google.com/store/apps/details?id=io.github.srednimax.urgent)** | Rings when the same number calls twice within a few minutes, even on silent. · [website](https://maksforge.com/urgent/) · [code](https://github.com/maks-sredniawa/urgent) |
+| <a href="https://play.google.com/store/apps/details?id=io.github.srednimax.kozica"><img src="https://maksforge.com/assets/icons/kozica.webp" width="48" alt="Kozica icon"></a> | **[Kozica](https://play.google.com/store/apps/details?id=io.github.srednimax.kozica)** | Offline map of hiking trails and bike routes in the Polish mountains. · [website](https://maksforge.com/kozica/) · [code](https://github.com/maks-sredniawa/kozica) |
 
 #### 🌐 Web apps
 
@@ -47,7 +48,6 @@
 
 | | | |
 |---|---|---|
-| <a href="https://maksforge.com/kozica/"><img src="https://maksforge.com/assets/icons/kozica.webp" width="48" alt="Kozica icon"></a> | **[Kozica](https://maksforge.com/kozica/)** | Offline trail map of the Polish mountains. · [code](https://github.com/maks-sredniawa/kozica) |
 | <a href="https://maksforge.com/darek/"><img src="https://maksforge.com/assets/icons/darek.webp" width="48" alt="Darek icon"></a> | **[Darek](https://maksforge.com/darek/)** | Polish voice assistant that opens your gate with a phone call, offline. · [code](https://github.com/maks-sredniawa/darek) |
 | <a href="https://maksforge.com/take-your-meds/"><img src="https://maksforge.com/assets/icons/take-your-meds.webp" width="48" alt="Take your meds icon"></a> | **[Take your meds](https://maksforge.com/take-your-meds/)** | Medication reminder that records each dose you take, with nothing leaving your phone. · [code](https://github.com/maks-sredniawa/take-your-meds) |
 | <a href="https://maksforge.com/woodworking-planner/"><img src="https://maksforge.com/assets/icons/woodworking-planner.webp" width="48" alt="Woodworking planner icon"></a> | **[Woodworking planner](https://maksforge.com/woodworking-planner/)** | Web app to plan a woodworking project in 3D and catch mistakes before you cut the first board, with nothing leaving your computer. · [code](https://github.com/maks-sredniawa/woodworking-planner) |
